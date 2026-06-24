@@ -1,0 +1,15 @@
+package com.gym.crm.model;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+public class TrainingType {
+    private Long id;
+    private String trainingTypeName;
+}

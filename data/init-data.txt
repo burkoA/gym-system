@@ -1,0 +1,17 @@
+# Format expected by StorageInitializer:
+# TRAINEE,id,firstName,lastName,username,password,isActive,dateOfBirth,address
+# TRAINER,id,firstName,lastName,username,password,isActive,specialization
+# TRAINING,id,trainerId,traineeId,trainingName,trainingTypeId,trainingTypeName,trainingDate,trainingDuration
+
+TRAINEE,1,John,Doe,john.doe,p@ss123,true,1995-06-15,123 Main St
+TRAINEE,2,Jane,Smith,jane.smith,p@ss456,true,1998-03-22,456 Elm Ave
+TRAINEE,3,Mike,Brown,mike.brown,p@ss789,false,1992-11-03,789 Oak Blvd
+
+TRAINER,1,Alice,Johnson,alice.johnson,trainer123,true,Yoga
+TRAINER,2,Bob,Williams,bob.williams,trainer456,true,CrossFit
+TRAINER,3,Emma,Davis,emma.davis,trainer789,false,Pilates
+
+TRAINING,1,1,1,Morning Yoga,1,Yoga,2026-06-01,60.0
+TRAINING,2,2,2,CrossFit Basics,2,CrossFit,2026-06-05,45.0
+TRAINING,3,3,1,Pilates Core,3,Pilates,2026-06-10,50.0
+
